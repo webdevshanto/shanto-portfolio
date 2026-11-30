@@ -6,9 +6,9 @@ import { Pagination, Autoplay } from 'swiper/modules'
 import { motion } from "framer-motion"
 import { useRef } from "react"
 import Image from "next/image"
-import portfolioPreview from "./image/portfolio.png"
 import eCommercePreview from "./image/e-commerce-platform.png"
 import landingPagePreview from "./image/landing_page.png"
+import parcelDeliveryPreview from "./image/ss02.png"
 import 'swiper/css'
 import 'swiper/css/pagination'
 
@@ -28,7 +28,7 @@ const Projects = () => {
       title: "Parcel Delivery Backend",
       description: "A secure parcel delivery backend with parcel booking, customer and delivery-agent roles, real-time status tracking, authentication, payment handling, and admin controls. Built to manage deliveries efficiently with reliable API workflows.",
       tech: ["Node.js", "Express", "TypeScript", "MongoDB", "Mongoose", "JWT", "Zod"],
-      image: portfolioPreview,
+      image: parcelDeliveryPreview,
       github: "https://github.com/webdevshanto/Parcel-Delivery-Backend",
       live: "https://shanto-portfolio-dev.vercel.app/"
     },
