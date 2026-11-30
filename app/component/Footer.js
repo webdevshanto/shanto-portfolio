@@ -17,7 +17,7 @@ const Footer = () => {
     { icon: FaGithub, href: "https://github.com/webdevshanto", label: "GitHub" },
     { icon: FaLinkedin, href: "*", label: "LinkedIn" },
     { icon: FaXTwitter, href: "*", label: "X" },
-    { icon: FaInstagram, href: "https://www.instagram.com/_s_h_shanto_2006_", label: "Instagram" },
+    { icon: FaInstagram, href: "https://www.instagram.com/_s.h.sh4nto_/", label: "Instagram" },
     { icon: FaEnvelope, href: "https://mail.google.com/mail/?view=cm&fs=1&to=sksanto2007@gmail.com", label: "Email" }
   ]
 

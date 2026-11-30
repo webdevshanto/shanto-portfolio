@@ -7,6 +7,7 @@ import { motion } from "framer-motion"
 import { useRef } from "react"
 import Image from "next/image"
 import portfolioPreview from "./image/portfolio.png"
+import eCommercePreview from "./image/e-commerce-platform.png"
 import landingPagePreview from "./image/landing_page.png"
 import 'swiper/css'
 import 'swiper/css/pagination'
@@ -16,19 +17,20 @@ const Projects = () => {
 
   const projects = [
     {
-      title: "Portfolio Website",
-      description: "Personal portfolio built with React and Tailwind CSS. Features smooth animations and responsive design.",
-      tech: ["React", "Tailwind", "Gsap", "Motion"],
-      image: portfolioPreview,
-      github: "https://github.com/webdevshanto/shanto-portfolio",
-      live: "https://shanto-portfolio-dev.vercel.app/"
-    },
-    {
-      title: "E-Commerce Platform",
+      title: "Mahira's Creation (E-Commerce)",
       description: "A full-stack e-commerce platform with user authentication, product management, and payment integration. Built with React, Node.js, Express, and PostgreSQL.",
       tech: ["React", "Tailwind", "Node.js", "Express", "JWT", "PostgreSQL", "NeonDB", "Cloudinary"],
+      image: eCommercePreview,
       github: "https://github.com/management-system-client-app/E-Commerce-Fontend",
       live: "https://e-commerce-fontend-mu.vercel.app/"
+    },
+    {
+      title: "Parcel Delivery Backend",
+      description: "A secure parcel delivery backend with parcel booking, customer and delivery-agent roles, real-time status tracking, authentication, payment handling, and admin controls. Built to manage deliveries efficiently with reliable API workflows.",
+      tech: ["Node.js", "Express", "TypeScript", "MongoDB", "Mongoose", "JWT", "Zod"],
+      image: portfolioPreview,
+      github: "https://github.com/webdevshanto/Parcel-Delivery-Backend",
+      live: "https://shanto-portfolio-dev.vercel.app/"
     },
     {
       title: "Business Landing Page",
@@ -163,19 +165,21 @@ const Projects = () => {
                   ))}
                 </div>
                 <div className="mt-auto flex flex-wrap gap-3 pt-2">
-                  <motion.a
-                    href={project.github}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    onClick={(event) => {
-                      if (!project.github) event.preventDefault()
-                    }}
-                    className="flex items-center gap-2 rounded-full bg-primary px-4 py-2 text-sm font-semibold text-white"
-                    whileHover={{ scale: 1.05, boxShadow: "0 5px 15px rgba(13, 36, 38, 0.3)" }}
-                    whileTap={{ scale: 0.95 }}
-                  >
-                    <FaGithub aria-hidden="true" /> Code
-                  </motion.a>
+                  {index !== 0 && (
+                    <motion.a
+                      href={project.github}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      onClick={(event) => {
+                        if (!project.github) event.preventDefault()
+                      }}
+                      className="flex items-center gap-2 rounded-full bg-primary px-4 py-2 text-sm font-semibold text-white"
+                      whileHover={{ scale: 1.05, boxShadow: "0 5px 15px rgba(13, 36, 38, 0.3)" }}
+                      whileTap={{ scale: 0.95 }}
+                    >
+                      <FaGithub aria-hidden="true" /> Code
+                    </motion.a>
+                  )}
                   <motion.a
                     href={project.live}
                     target="_blank"
@@ -187,7 +191,7 @@ const Projects = () => {
                     whileHover={{ scale: 1.05, boxShadow: "0 5px 15px rgba(174, 255, 114, 0.3)" }}
                     whileTap={{ scale: 0.95 }}
                   >
-                    <FaExternalLinkAlt aria-hidden="true" /> Demo
+                    <FaExternalLinkAlt aria-hidden="true" /> {index === 0 ? "Live Link" : "Demo"}
                   </motion.a>
                 </div>
               </div>
