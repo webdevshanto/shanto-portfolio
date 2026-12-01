@@ -154,8 +154,8 @@ const About = () => {
               </motion.div>
               <div>
                 <p className="text-[10px] sm:text-[12px] md:text-[14px] text-gray-500 dark:text-gray-400 -mb-2 sm:-mb-1.5 md:mb-0">Email Us At</p>
-                <a href="mailto:webdevshanto2007@outlook.com" className="text-[12px] sm:text-[13px] md:text-[14px] lg:text-[15px] xl:text-[16px] 2xl:text-[18px] font-semibold text-gray-900 dark:text-white hover:text-secondary transition-colors">
-                  webdevshanto2007@outlook.com
+                <a href="mailto:shshanto1071@gmail.com" className="text-[12px] sm:text-[13px] md:text-[14px] lg:text-[15px] xl:text-[16px] 2xl:text-[18px] font-semibold text-gray-900 dark:text-white hover:text-secondary transition-colors">
+                  shshanto1071@gmail.com
                 </a>
               </div>
             </motion.div>

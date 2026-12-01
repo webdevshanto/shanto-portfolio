@@ -22,7 +22,7 @@ const Projects = () => {
       tech: ["React", "Tailwind", "Node.js", "Express", "JWT", "PostgreSQL", "NeonDB", "Cloudinary"],
       image: eCommercePreview,
       github: "https://github.com/management-system-client-app/E-Commerce-Fontend",
-      live: "https://e-commerce-fontend-mu.vercel.app/"
+      live: "https://www.mahirascreation.com/"
     },
     {
       title: "Parcel Delivery Backend",
@@ -30,7 +30,7 @@ const Projects = () => {
       tech: ["Node.js", "Express", "TypeScript", "MongoDB", "Mongoose", "JWT", "Zod"],
       image: parcelDeliveryPreview,
       github: "https://github.com/webdevshanto/Parcel-Delivery-Backend",
-      live: "https://shanto-portfolio-dev.vercel.app/"
+      live: "https://parcel-delivery-backend-eta.vercel.app/"
     },
     {
       title: "Business Landing Page",

@@ -18,7 +18,7 @@ const Footer = () => {
     { icon: FaLinkedin, href: "*", label: "LinkedIn" },
     { icon: FaXTwitter, href: "*", label: "X" },
     { icon: FaInstagram, href: "https://www.instagram.com/_s.h.sh4nto_/", label: "Instagram" },
-    { icon: FaEnvelope, href: "https://mail.google.com/mail/?view=cm&fs=1&to=sksanto2007@gmail.com", label: "Email" }
+    { icon: FaEnvelope, href: "https://mail.google.com/mail/?view=cm&fs=1&to=shshanto1071@gmail.com", label: "Email" }
   ]
 
   return (
@@ -102,7 +102,7 @@ const Footer = () => {
             <h3 className="text-[12px] sm:text-[13px] md:text-[14px] lg:text-[15px] xl:text-[16px] 2xl:text-[18px] font-bold mb-2 sm:mb-3 md:mb-4">Contact</h3>
             <ul className="space-y-2 text-gray-300 text-[12px] sm:text-[12px] md:text-[13px] lg:text-[14px] xl:text-[15px] 2xl:text-[16px]">
               <li>Sharif Market, 27 Road, Gazipura, Tongi, Gazipur</li>
-              <li>webdevshanto2007@outlook.com</li>
+              <li>shshanto1071@gmail.com</li>
               <li>+880 1570 232 274</li>
             </ul>
           </div>

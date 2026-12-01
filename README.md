@@ -48,7 +48,7 @@ Open [http://localhost:3000](http://localhost:3000).
 Create `.env.local` in the project root:
 
 ```env
-EMAIL_USER=your-gmail-address@gmail.com
+EMAIL_USER=shshanto1071@gmail.com
 EMAIL_PASS=your-gmail-app-password
 ```
 
