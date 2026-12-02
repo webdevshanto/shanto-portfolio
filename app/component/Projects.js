@@ -35,7 +35,7 @@ const Projects = () => {
     {
       title: "Business Landing Page",
       description: "A professional landing page built from Figma design using React and Tailwind CSS, focused on responsiveness and modern layout.",
-      tech: ["React", "CSS", "Tailwind"],
+      tech: ["React", "Tailwind CSS", "JavaScript", "Motion"],
       image: landingPagePreview,
       github: "https://github.com/webdevshanto/modern-business-landing-page",
       live: "https://modern-business-landing-page-gamma-tan.vercel.app/"
